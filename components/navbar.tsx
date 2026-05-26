@@ -34,7 +34,7 @@ export function Navbar() {
         <div className="flex justify-between items-center h-16">
           {/* Logo/Home Link */}
           <Link href="/" className="flex-shrink-0">
-            <span className="text-2xl font-bold text-primary">AP</span>
+            <span className="text-2xl font-bold text-primary">Portfolio</span>
           </Link>
 
           {/* Desktop Navigation - Right Aligned */}
@@ -101,11 +101,10 @@ export function Navbar() {
                   key={section.href}
                   href={section.href}
                   onClick={() => setIsOpen(false)}
-                  className={`px-3 py-2 rounded-md text-base font-medium transition-colors ${
-                    isActive(section.href)
-                      ? 'bg-primary text-primary-foreground'
-                      : 'text-foreground/80 hover:bg-secondary'
-                  }`}
+                  className={`px-3 py-2 rounded-md text-base font-medium transition-colors ${isActive(section.href)
+                    ? 'bg-primary text-primary-foreground'
+                    : 'text-foreground/80 hover:bg-secondary'
+                    }`}
                 >
                   {section.name}
                 </Link>

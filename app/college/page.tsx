@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { Navbar } from '@/components/navbar'
 import { EducationSection } from '@/components/sections/education-section'
 
@@ -7,32 +8,72 @@ export default function CollegePage() {
       title: 'University Enrollment',
       description: 'Admitted to and enrolled at a prestigious university, beginning the pursuit of a Bachelor\'s degree in Computer Science.',
     },
-    {
-      title: 'Semester Honor Roll',
-      description: 'Consistently placed on the Dean\'s List for academic excellence, maintaining a GPA above 3.7 throughout university.',
-    },
-    {
-      title: 'Research Internship',
-      description: 'Completed summer internship at a leading technology company, gaining practical experience in software development and systems design.',
-    },
-    {
-      title: 'Capstone Project',
-      description: 'Developed an innovative web application as capstone project, demonstrating mastery of full-stack development and software engineering principles.',
-    },
-    {
-      title: 'Mentorship Activities',
-      description: 'Mentored junior students and participated in peer tutoring programs, giving back to the academic community.',
-    },
-    {
-      title: 'Graduation Achievement',
-      description: 'Successfully completed Bachelor\'s degree with distinction, earning recognition as a top graduate in the class.',
-    },
   ]
 
   return (
     <>
       <Navbar />
       <main>
+        <div className="py-12 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-6xl mx-auto mb-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/college3-xm1jXJoIIXUyleHt92E3PbHGW1xPbX.jpg"
+                  alt="College classroom group photo"
+                  width={500}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/college-tU0MiPugvQUKWvdGyX5GHOgNb4BL2f.jpg"
+                  alt="College rooftop group selfie"
+                  width={500}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/college4-1zgLfXNH4TNfgE5mFa9vDo42P8fPfr.jpg"
+                  alt="College teaching area group photo"
+                  width={500}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/college6-jvH3aVn0RWPdsOzOIG2NgvmN9Nf0D2.jpg"
+                  alt="College classroom casual group"
+                  width={500}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/college2-9iBJxupLj3KTN5xh32GKIadlNpNW2r.jpg"
+                  alt="College outdoor group activity"
+                  width={500}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/college5-TSTy6o9P0pEMSxbyCW6kFWYjJXcwcj.jpg"
+                  alt="College selfie group moment"
+                  width={500}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
         <EducationSection
           schoolName="University / College"
           period="Age 18-22"

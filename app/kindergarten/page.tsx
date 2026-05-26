@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { Navbar } from '@/components/navbar'
 import { EducationSection } from '@/components/sections/education-section'
 
@@ -33,6 +34,19 @@ export default function KindergartenPage() {
     <>
       <Navbar />
       <main>
+        <div className="py-12 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-5xl mx-auto mb-12">
+            <div className="rounded-lg overflow-hidden shadow-lg">
+              <Image
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kindergarden-oFiTw2YPHq1rnMoDphJ0nipj64BEwz.jpg"
+                alt="Kindergarten memories"
+                width={1200}
+                height={800}
+                className="w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+        </div>
         <EducationSection
           schoolName="Kindergarten"
           period="Age 5-6"

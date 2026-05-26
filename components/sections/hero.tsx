@@ -33,19 +33,13 @@ export function Hero() {
         animate="visible"
         className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center"
       >
-        {/* Avatar Placeholder */}
-        <motion.div variants={itemVariants} className="mb-8 flex justify-center">
-          <div className="w-24 h-24 sm:w-32 sm:h-32 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white text-4xl sm:text-5xl font-bold shadow-lg">
-            AP
-          </div>
-        </motion.div>
 
         {/* Main Heading */}
         <motion.h1
           variants={itemVariants}
           className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-4"
         >
-          My Educational <span className="text-primary">Journey</span>
+          <span className="text-primary">Fundamentals of Web Programming</span>
         </motion.h1>
 
         {/* Subheading */}
@@ -53,7 +47,7 @@ export function Hero() {
           variants={itemVariants}
           className="text-lg sm:text-xl text-foreground/70 mb-8 max-w-2xl mx-auto"
         >
-          Exploring my academic growth and achievements from kindergarten through college
+          Presented by: Alden Cedric L. Pe Lim
         </motion.p>
 
         {/* Description */}
@@ -70,7 +64,7 @@ export function Hero() {
             href="/kindergarten"
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-lg font-semibold hover:bg-primary/90 transition-all hover:gap-3 shadow-lg hover:shadow-xl"
           >
-            Explore My Journey
+            Explore My Portfolio
             <ArrowRight className="w-5 h-5" />
           </Link>
         </motion.div>

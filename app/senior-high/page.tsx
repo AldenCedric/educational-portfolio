@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { Navbar } from '@/components/navbar'
 import { EducationSection } from '@/components/sections/education-section'
 
@@ -33,6 +34,30 @@ export default function SeniorHighPage() {
     <>
       <Navbar />
       <main>
+        <div className="py-12 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-5xl mx-auto mb-12">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/seniorhighschool-fgeCbxL9hEonAGXAIwelb9k9CiJhnn.jpg"
+                  alt="Senior high school class photo"
+                  width={600}
+                  height={800}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/seniorhighschool2-9yAmvv2mxuBUETib0ZmsDpScWrVnOv.jpg"
+                  alt="Senior high school batch photo"
+                  width={600}
+                  height={800}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
         <EducationSection
           schoolName="Senior High School"
           period="Grades 11-12 (Age 16-18)"
